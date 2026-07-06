@@ -1,0 +1,14 @@
+{
+  "name": "mes-sap-check",
+  "version": "1.0.0",
+  "main": "check.js",
+  "scripts": {
+    "start": "node check.js"
+  },
+  "dependencies": {
+    "@sap/hana-client": "^2.25.33",
+    "dotenv": "^16.6.1",
+    "exceljs": "^4.4.0",
+    "mssql": "^11.0.1"
+  }
+}
